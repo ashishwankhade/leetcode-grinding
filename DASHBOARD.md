@@ -2,13 +2,13 @@
 
 # LeetCode solutions
 
-**1 unique problem solved**
+**2 unique problems solved**
 
 ## [Difficulty](difficulty/README.md)
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Easy](difficulty/Easy.md) | 1 | 100.0% |
+| [Easy](difficulty/Easy.md) | 2 | 100.0% |
 | [Medium](difficulty/Medium.md) | 0 | 0.0% |
 | [Hard](difficulty/Hard.md) | 0 | 0.0% |
 | [Unknown](difficulty/Unknown.md) | 0 | 0.0% |
@@ -17,17 +17,20 @@
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Array](topics/Array.md) | 1 | 100.0% |
-| [Two Pointers](topics/Two-Pointers.md) | 1 | 100.0% |
+| [Array](topics/Array.md) | 2 | 100.0% |
+| [Hash Table](topics/Hash-Table.md) | 1 | 50.0% |
+| [Sorting](topics/Sorting.md) | 1 | 50.0% |
+| [Two Pointers](topics/Two-Pointers.md) | 1 | 50.0% |
 
 ## Languages · problems per language
 
-Java **1**
+Java **2**
 
 ## Recently added
 
 | # | Problem | Difficulty | Topics | Solutions | LeetCode |
 |---:|---|---|---|---|---|
+| 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
 
 ## All problems
@@ -35,3 +38,4 @@ Java **1**
 | # | Problem | Difficulty | Topics | Solutions | LeetCode |
 |---:|---|---|---|---|---|
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
+| 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
