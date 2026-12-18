@@ -1,0 +1,55 @@
+name: Update dashboard
+on:
+  push:
+    branches: [main]
+    paths:
+      - '[0-9]*/**'
+      - README.md
+      - stats.json
+      - scripts/generate_dashboard.py
+      - .github/workflows/update-dashboard.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: leetcode-dashboard
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Regenerate and publish from latest main
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3 4; do
+            echo "Dashboard attempt $attempt"
+            git fetch origin main
+            git switch --detach FETCH_HEAD
+            python3 -B -m unittest discover -s tests
+            python3 -B scripts/generate_dashboard.py
+            git add -A -- DASHBOARD.md difficulty topics
+            if git diff --cached --quiet; then
+              echo "Dashboard already current"
+              exit 0
+            fi
+            git diff --cached --stat
+            git commit -m "Refresh LeetCode dashboard"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push failed, retrying from latest main"
+            sleep "$((attempt * 3))"
+          done
+          echo "::error::Could not publish dashboard. Check branch rules and token permissions."
+          exit 1

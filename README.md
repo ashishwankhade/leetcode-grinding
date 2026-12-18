@@ -1,4 +1,9 @@
 # leetcode-grinding
+
+<!-- Dashboard Start -->
+[Solution dashboard](DASHBOARD.md) · [Difficulty](difficulty/README.md) · [Topics](topics/README.md)
+<!-- Dashboard End -->
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
