@@ -54,3 +54,33 @@ data inspect topic markers, folder labels, HTML headers and JSON syntax.
 For output conflicts inspect symlinks and unmarked files before moving
 manual notes. Extend LANG or the metadata parsers with matching fixtures in
 tests/test_dashboard.py. Update push filters if adding new inputs.
+
+## Revisions
+
+Open the [revision tracker](../REVISION.md) and practice from the problem link.
+After revisiting a solved problem, run these commands from a full checkout
+of main (replace 26 with the solved ID).
+
+```sh
+python3 -B scripts/revise.py 26
+git add revisions.json REVISION.md
+git commit -m "Log revision for problem 26"
+git push origin main
+```
+
+Manual dates live in revisions.json. The workflow only reads that file.
+Run `python3 -B scripts/revise.py --refresh` to rebuild REVISION.md without
+logging a review. Run this after the dashboard generator for a full refresh.
+The same workflow runs daily at 00:17 India time (18:47 UTC), subject to
+GitHub scheduling delays. Only changed pages are published.
+
+The first matching Git commit for a current solution path establishes the
+solve date. Later commits with LeetHub's "Time: …, Space: … - LeetHub"
+subject count as reviews. Unchanged submissions, missing commits or changed
+formats may be invisible. Use manual logging in those cases. Without a
+known solve date the next date stays unknown until a review is logged.
+
+The first review is due one day after solving. Each distinct review day
+moves the next date by 3, 7, 14, 30, then 60 days (repeating 60).
+Automatic and manual reviews on the same India calendar day count once.
+Only IDs with solution files in the current checkout appear.

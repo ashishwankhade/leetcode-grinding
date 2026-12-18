@@ -34,6 +34,7 @@ class Dashboard(unittest.TestCase):
         self.assertTrue((self.root / "difficulty/Hard.md").exists())
 
     def test_single_and_links(self):
+        (self.root / "REVISION.md").touch()  # Generated separately by revise.py
         directory = self.problem(file="a #1.java")
         (directory / "README.md").write_text(
             '<h2><a href="https://leetcode.com/problems/test">1. A | B</a></h2><h3>Easy</h3>')

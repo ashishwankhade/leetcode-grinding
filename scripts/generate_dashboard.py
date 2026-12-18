@@ -155,6 +155,7 @@ def generate(root):
     difficulty = index("difficulty", levels.items())
     progress = index("topics", sorted(topics.items()))
     dashboard = ["# LeetCode solutions", f"**{total} unique {noun} solved**",
+                 "[Revision tracker](REVISION.md)",
                  "## [Difficulty](difficulty/README.md)", difficulty,
                  "## [Topics](topics/README.md)", progress,
                  "## Languages · problems per language",

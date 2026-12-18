@@ -8,6 +8,10 @@ on:
       - stats.json
       - scripts/generate_dashboard.py
       - .github/workflows/update-dashboard.yml
+      - scripts/revise.py
+      - revisions.json
+  schedule:
+    - cron: "47 18 * * *"  # 00:17 IST
   workflow_dispatch:
 
 permissions:
@@ -38,7 +42,8 @@ jobs:
             git switch --detach FETCH_HEAD
             python3 -B -m unittest discover -s tests
             python3 -B scripts/generate_dashboard.py
-            git add -A -- DASHBOARD.md difficulty topics
+            python3 -B scripts/revise.py --refresh
+            git add -A -- DASHBOARD.md REVISION.md difficulty topics
             if git diff --cached --quiet; then
               echo "Dashboard already current"
               exit 0
