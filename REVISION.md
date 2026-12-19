@@ -8,5 +8,5 @@
 
 | # | Practice | Difficulty | Reviews | Last reviewed | Next review | Status | Solution |
 |---:|---|---|---:|---|---|---|---|
-| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Easy | 0 | Never | 2026-12-19 | Due today | [View](0026-remove-duplicates-from-sorted-array/) |
-| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy | 0 | Never | 2026-12-19 | Due today | [View](0217-contains-duplicate/) |
+| 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0026-remove-duplicates-from-sorted-array/) |
+| 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0217-contains-duplicate/) |
