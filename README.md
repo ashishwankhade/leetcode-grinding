@@ -11,6 +11,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ashishwankhade/leetcode-grinding/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ashishwankhade/leetcode-grinding/tree/master/0217-contains-duplicate) |
+| [0485-max-consecutive-ones](https://github.com/ashishwankhade/leetcode-grinding/tree/master/0485-max-consecutive-ones) |
 ## Two Pointers
 |  |
 | ------- |
