@@ -2,7 +2,7 @@
 
 # LeetCode solutions
 
-**3 unique problems solved**
+**4 unique problems solved**
 
 [Revision tracker](REVISION.md)
 
@@ -10,7 +10,7 @@
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Easy](difficulty/Easy.md) | 3 | 100.0% |
+| [Easy](difficulty/Easy.md) | 4 | 100.0% |
 | [Medium](difficulty/Medium.md) | 0 | 0.0% |
 | [Hard](difficulty/Hard.md) | 0 | 0.0% |
 | [Unknown](difficulty/Unknown.md) | 0 | 0.0% |
@@ -19,19 +19,21 @@
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Array](topics/Array.md) | 3 | 100.0% |
-| [Hash Table](topics/Hash-Table.md) | 1 | 33.3% |
-| [Sorting](topics/Sorting.md) | 1 | 33.3% |
-| [Two Pointers](topics/Two-Pointers.md) | 1 | 33.3% |
+| [Array](topics/Array.md) | 3 | 75.0% |
+| [Hash Table](topics/Hash-Table.md) | 1 | 25.0% |
+| [Sorting](topics/Sorting.md) | 1 | 25.0% |
+| [String](topics/String.md) | 1 | 25.0% |
+| [Two Pointers](topics/Two-Pointers.md) | 1 | 25.0% |
 
 ## Languages · problems per language
 
-Java **3**
+Java **4**
 
 ## Recently added
 
 | # | Problem | Difficulty | Topics | Solutions | LeetCode |
 |---:|---|---|---|---|---|
+| 58 | [Length of Last Word](0058-length-of-last-word/) | Easy | String | [Java](0058-length-of-last-word/0058-length-of-last-word.java) | [Open](https://leetcode.com/problems/length-of-last-word) |
 | 485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | Easy | Array | [Java](0485-max-consecutive-ones/0485-max-consecutive-ones.java) | [Open](https://leetcode.com/problems/max-consecutive-ones) |
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
@@ -41,5 +43,6 @@ Java **3**
 | # | Problem | Difficulty | Topics | Solutions | LeetCode |
 |---:|---|---|---|---|---|
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
+| 58 | [Length of Last Word](0058-length-of-last-word/) | Easy | String | [Java](0058-length-of-last-word/0058-length-of-last-word.java) | [Open](https://leetcode.com/problems/length-of-last-word) |
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
 | 485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | Easy | Array | [Java](0485-max-consecutive-ones/0485-max-consecutive-ones.java) | [Open](https://leetcode.com/problems/max-consecutive-ones) |
