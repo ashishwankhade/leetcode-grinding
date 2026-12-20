@@ -2,7 +2,7 @@
 
 # LeetCode solutions
 
-**2 unique problems solved**
+**3 unique problems solved**
 
 [Revision tracker](REVISION.md)
 
@@ -10,7 +10,7 @@
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Easy](difficulty/Easy.md) | 2 | 100.0% |
+| [Easy](difficulty/Easy.md) | 3 | 100.0% |
 | [Medium](difficulty/Medium.md) | 0 | 0.0% |
 | [Hard](difficulty/Hard.md) | 0 | 0.0% |
 | [Unknown](difficulty/Unknown.md) | 0 | 0.0% |
@@ -19,19 +19,20 @@
 
 | Group | Problems | Share |
 |---|---:|---:|
-| [Array](topics/Array.md) | 2 | 100.0% |
-| [Hash Table](topics/Hash-Table.md) | 1 | 50.0% |
-| [Sorting](topics/Sorting.md) | 1 | 50.0% |
-| [Two Pointers](topics/Two-Pointers.md) | 1 | 50.0% |
+| [Array](topics/Array.md) | 3 | 100.0% |
+| [Hash Table](topics/Hash-Table.md) | 1 | 33.3% |
+| [Sorting](topics/Sorting.md) | 1 | 33.3% |
+| [Two Pointers](topics/Two-Pointers.md) | 1 | 33.3% |
 
 ## Languages · problems per language
 
-Java **2**
+Java **3**
 
 ## Recently added
 
 | # | Problem | Difficulty | Topics | Solutions | LeetCode |
 |---:|---|---|---|---|---|
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | Easy | Array | [Java](0485-max-consecutive-ones/0485-max-consecutive-ones.java) | [Open](https://leetcode.com/problems/max-consecutive-ones) |
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
 
@@ -41,3 +42,4 @@ Java **2**
 |---:|---|---|---|---|---|
 | 26 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers | [Java](0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.java) | [Open](https://leetcode.com/problems/remove-duplicates-from-sorted-array) |
 | 217 | [Contains Duplicate](0217-contains-duplicate/) | Easy | Array, Hash Table, Sorting | [Java](0217-contains-duplicate/0217-contains-duplicate.java) | [Open](https://leetcode.com/problems/contains-duplicate) |
+| 485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | Easy | Array | [Java](0485-max-consecutive-ones/0485-max-consecutive-ones.java) | [Open](https://leetcode.com/problems/max-consecutive-ones) |

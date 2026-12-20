@@ -4,9 +4,10 @@
 
 [Dashboard](DASHBOARD.md) · [How to log a revision](docs/AUTOMATION.md#revisions)
 
-**2 due** · 2 solved · Dates in IST
+**2 due** · 3 solved · Dates in IST
 
 | # | Practice | Difficulty | Reviews | Last reviewed | Next review | Status | Solution |
 |---:|---|---|---:|---|---|---|---|
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0026-remove-duplicates-from-sorted-array/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0217-contains-duplicate/) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | Easy | 0 | Never | 2026-12-21 | Upcoming | [View](0485-max-consecutive-ones/) |
