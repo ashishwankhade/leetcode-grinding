@@ -4,11 +4,11 @@
 
 [Dashboard](DASHBOARD.md) · [How to log a revision](docs/AUTOMATION.md#revisions)
 
-**2 due** · 4 solved · Dates in IST
+**4 due** · 4 solved · Dates in IST
 
 | # | Practice | Difficulty | Reviews | Last reviewed | Next review | Status | Solution |
 |---:|---|---|---:|---|---|---|---|
 | 26 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0026-remove-duplicates-from-sorted-array/) |
 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate) | Easy | 0 | Never | 2026-12-19 | Overdue | [View](0217-contains-duplicate/) |
-| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word) | Easy | 0 | Never | 2026-12-21 | Upcoming | [View](0058-length-of-last-word/) |
-| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | Easy | 0 | Never | 2026-12-21 | Upcoming | [View](0485-max-consecutive-ones/) |
+| 58 | [Length of Last Word](https://leetcode.com/problems/length-of-last-word) | Easy | 0 | Never | 2026-12-21 | Due today | [View](0058-length-of-last-word/) |
+| 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | Easy | 0 | Never | 2026-12-21 | Due today | [View](0485-max-consecutive-ones/) |
